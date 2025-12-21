@@ -139,3 +139,17 @@ with open('/content/results/WP048/WP048-cgi.zip', 'wb') as fd:
     fd.write(r._content)
 ```
 ___
+#### 9. Abra o arquivo .zip
+```
+!unzip /content/results/WP048/WP048-cgi.zip -d /content/results/WP048/
+
+#### Output gerado
+```
+Archive:  /content/results/WP048/WP048-cgi.zip
+  inflating: /content/results/WP048/alterations.tsv  
+  inflating: /content/results/WP048/biomarkers.tsv  
+  inflating: /content/results/WP048/input01.tsv  
+  inflating: /content/results/WP048/summary.txt  
+```
+___
+#### 10. 
