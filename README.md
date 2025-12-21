@@ -1,1 +1,5 @@
-# Variantes-Som-ticas-Part-1
+# Variantes Somáticas 1
+## Objetivo: 
+### 1. Fazer a filtragem de variantes de câncer somáticas do VCF até o CGI, para difenciar variantes drivers ou passengers de câncer do seu VCF    
+### 2. Analisar as amostras WP048, WP017, WP019, WP058 e WP068.
+### 3. Montar uma tabela geral que reúne informações das 5 amostras analisadas.
