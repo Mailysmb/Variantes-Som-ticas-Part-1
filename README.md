@@ -114,3 +114,9 @@ r.json()
   '2025-12-13 14:48:57,316 INFO     Analysis done\n']}
 ```
 ___
+#### 6. Dar a definição dos 4 arquivo abaixo com base no site do CGI
+
+alterations.tsv: Arquivo gerado de análise de alterações que contém as anotações de todas as variantes
+biomarkers.tsv: Arquivo gerado que contém os biomarcadores putativos de resposta ao medicamento encontrados no tumor, organizados de acordo com diferentes níveis de relevância clínica
+input01.tsv: Arquivo de entrada padronizado do (CGI)para conferência de integridade, permitindo identificar variantes ignoradas ou inconsistências de interpretação."
+summary.txt: ...
