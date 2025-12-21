@@ -85,3 +85,32 @@ r.json()
   'date': '2025-12-13 13:48:43'}}
 ```
 ___
+#### 5. Verificar o Log Completo do JobID
+>  Verifica o status em cada etapa do CGI.
+```
+import requests
+job_id ="9e078c95efb397138091"
+
+headers = {'Authorization': 'mailysmb@gmail.com {SEU_TOKEN}'}
+payload={'action':'logs'}
+r = requests.get('https://www.cancergenomeinterpreter.org/api/v1/%s' % job_id, headers=headers, params=payload)
+r.json()
+```
+#### Output gerado
+```
+{'status': 'Done',
+ 'logs': ['# cgi analyze input.tsv -c HEMATO -g hg38',
+  '2025-12-13 14:48:46,880 INFO     Parsing input01.tsv\n',
+  '2025-12-13 14:48:50,417 INFO     Running VEP\n',
+  '2025-12-13 14:48:51,471 INFO     Check cancer genes and consensus roles\n',
+  '2025-12-13 14:48:51,549 INFO     Annotate BoostDM mutations\n',
+  '2025-12-13 14:48:51,596 INFO     Annotate OncodriveMUT mutations\n',
+  '2025-12-13 14:48:53,798 INFO     Annotate validated oncogenic mutations\n',
+  '2025-12-13 14:48:53,941 INFO     Check oncogenic classification\n',
+  '2025-12-13 14:48:54,000 INFO     Matching biomarkers\n',
+  '2025-12-13 14:48:54,090 INFO     Prescription finished\n',
+  '2025-12-13 14:48:54,102 INFO     Aggregate metrics\n',
+  '2025-12-13 14:48:57,284 INFO     Compress output files\n',
+  '2025-12-13 14:48:57,316 INFO     Analysis done\n']}
+```
+___
