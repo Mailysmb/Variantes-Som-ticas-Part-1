@@ -127,3 +127,15 @@ ___
 mkdir -p results/WP048
 ```
 ___
+#### 8. Download do arquivo .zip
+```
+import requests
+job_id ="76f95072cb1a8ce6c53e"
+
+headers = {'Authorization': 'mailysmb@gmail.com {SEU_TOKEN}'}
+payload={'action':'download'}
+r = requests.get('https://www.cancergenomeinterpreter.org/api/v1/%s' % job_id, headers=headers, params=payload)
+with open('/content/results/WP048/WP048-cgi.zip', 'wb') as fd:
+    fd.write(r._content)
+```
+___
