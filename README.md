@@ -172,13 +172,8 @@ import pandas as pd
 pd.read_csv('/content/results/WP048/alterations.tsv',sep='\t',index_col=False, engine= 'python')
 ```
 #### Output gerado
-{| index | Input ID   | CHROMOSOME | POSITION  | REF | ALT | CHR  | POS       | ALT\_TYPE | STRAND | CGI-Sample ID | CGI-Gene | CGI-Protein Change | CGI-Oncogenic Summary                 | CGI-Oncogenic Prediction                      | CGI-External oncogenic annotation | CGI-Mutation        | CGI-Consequence   | CGI-Transcript  | CGI-STRAND | CGI-Type |
+|index | Input ID   | CHROMOSOME | POSITION  | REF | ALT | CHR  | POS       | ALT\_TYPE | STRAND | CGI-Sample ID | CGI-Gene | CGI-Protein Change | CGI-Oncogenic Summary                 | CGI-Oncogenic Prediction                      | CGI-External oncogenic annotation | CGI-Mutation        | CGI-Consequence   | CGI-Transcript  | CGI-STRAND | CGI-Type |
 |-------|------------|------------|-----------|-----|-----|------|-----------|-----------|--------|---------------|----------|--------------------|---------------------------------------|-----------------------------------------------|-----------------------------------|---------------------|-------------------|-----------------|------------|----------|
 | 0     | input01\_1 | 1          | 114716123 | C   | T   | chr1 | 114716123 | snp       | +      | input01       | NRAS     | G13D               | oncogenic \(predicted and annotated\) | driver \(boostDM: non-tissue-specific model\) | cgi,oncokb,clinvar:13901          | chr1:114716123 C\>T | missense\_variant | ENST00000369535 | +          | SNV      |
-| 1     | input01\_2 | 9          | 5073770   | G   | T   | chr9 | 5073770   | snp       | +      | input01       | JAK2     | V617F              | oncogenic \(annotat)}
+| 1     | input01\_2 | 9          | 5073770   | G   | T   | chr9 | 5073770   | snp       | +      | input01       | JAK2     | V617F              | oncogenic \(annotat)
 ___
-!git config --global user.email "mailysmb@gmail.com"
-!git config --global user.name "Mailysmb"
-!git add csv('/content/results/WP048/alterations.tsv')
-!git commit -m "variante WP048"
-!git push origin main
