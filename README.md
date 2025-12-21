@@ -176,3 +176,11 @@ pd.read_csv('/content/results/WP048/alterations.tsv',sep='\t',index_col=False, e
 |-------|------------|------------|-----------|-----|-----|------|-----------|-----------|--------|---------------|----------|--------------------|---------------------------------------|-----------------------------------------------|-----------------------------------|---------------------|-------------------|-----------------|------------|----------|
 | 0     | input01\_1 | 1          | 114716123 | C   | T   | chr1 | 114716123 | snp       | +      | input01       | NRAS     | G13D               | oncogenic \(predicted and annotated\) | driver \(boostDM: non-tissue-specific model\) | cgi,oncokb,clinvar:13901          | chr1:114716123 C\>T | missense\_variant | ENST00000369535 | +          | SNV      |
 | 1     | input01\_2 | 9          | 5073770   | G   | T   | chr9 | 5073770   | snp       | +      | input01       | JAK2     | V617F              | oncogenic \(annotat)}
+___
+# 3. Enviar para o GitHub (Exemplo rápido usando comandos de terminal)
+# Nota: Você precisará ter configurado seu token de acesso (PAT)
+!git config --global user.email "seu-email@exemplo.com"
+!git config --global user.name "Seu Nome"
+!git add tabela_resultados.csv
+!git commit -m "Adicionando tabela de estatísticas"
+!git push origin mai
