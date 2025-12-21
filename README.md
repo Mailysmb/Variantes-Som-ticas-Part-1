@@ -158,11 +158,11 @@ ___
 ```
 #### Output gerado
 ```
-Requirement already satisfied: pandas in /usr/local/lib/python3.12/dist-packages (2.2.2)
-Requirement already satisfied: numpy>=1.26.0 in /usr/local/lib/python3.12/dist-packages (from pandas) (2.0.2)
-Requirement already satisfied: python-dateutil>=2.8.2 in /usr/local/lib/python3.12/dist-packages (from pandas) (2.9.0.post0)
-Requirement already satisfied: pytz>=2020.1 in /usr/local/lib/python3.12/dist-packages (from pandas) (2025.2)
-Requirement already satisfied: tzdata>=2022.7 in /usr/local/lib/python3.12/dist-packages (from pandas) (2025.3)
+Requirement already satisfied: pandas in /usr/local/lib/python3.12/dist-packages (2.2.2) \
+Requirement already satisfied: numpy>=1.26.0 in /usr/local/lib/python3.12/dist-packages (from pandas) (2.0.2) \
+Requirement already satisfied: python-dateutil>=2.8.2 in /usr/local/lib/python3.12/dist-packages (from pandas) (2.9.0.post0) \
+Requirement already satisfied: pytz>=2020.1 in /usr/local/lib/python3.12/dist-packages (from pandas) (2025.2) \
+Requirement already satisfied: tzdata>=2022.7 in /usr/local/lib/python3.12/dist-packages (from pandas) (2025.3) \
 Requirement already satisfied: six>=1.5 in /usr/local/lib/python3.12/dist-packages (from python-dateutil>=2.8.2->pandas) (1.17.0)
 ```
 ___
@@ -172,10 +172,7 @@ import pandas as pd
 pd.read_csv('/content/results/WP048/alterations.tsv',sep='\t',index_col=False, engine= 'python')
 ```
 #### Output gerado
-[{"index":0,"Input ID":"input01_1","CHROMOSOME":1,"POSITION":114716123,"REF":"C","ALT":"T","CHR":"chr1","POS":114716123,"ALT_TYPE":"snp","STRAND":"+","CGI-Sample ID":"input01","CGI-Gene":"NRAS","CGI-Protein Change":"G13D","CGI-Oncogenic Summary":"oncogenic (predicted and annotated)","CGI-Oncogenic Prediction":"driver (boostDM: non-tissue-specific model)","CGI-External oncogenic annotation":"cgi,oncokb,clinvar:13901","CGI-Mutation":"chr1:114716123 C>T","CGI-Consequence":"missense_variant","CGI-Transcript":"ENST00000369535","CGI-STRAND":"+","CGI-Type":"SNV"},{"index":1,"Input ID":"input01_2","CHROMOSOME":9,"POSITION":5073770,"REF":"G","ALT":"T","CHR":"chr9","POS":5073770,"ALT_TYPE":"snp","STRAND":"+","CGI-Sample ID":"input01","CGI-Gene":"JAK2","CGI-Protein Change":"V617F","CGI-Oncogenic Summary":"oncogenic (annotated)","CGI-Oncogenic Prediction":"passenger (oncodriveMUT)","CGI-External oncogenic annotation":"cgi,oncokb,clinvar:14662","CGI-Mutation":"chr9:5073770 G>T","CGI-Consequence":"missense_variant","CGI-Transcript":"ENST00000381652","CGI-STRAND":"+","CGI-Type":"SNV"}]
-___
-
-{|index|Input ID  |CHROMOSOME|POSITION |REF|ALT|CHR |POS      |ALT\_TYPE|STRAND|CGI-Sample ID|CGI-Gene|CGI-Protein Change|CGI-Oncogenic Summary                |CGI-Oncogenic Prediction                          |CGI-External oncogenic annotation|CGI-Mutation        |CGI-Consequence  |CGI-Transcript |CGI-STRAND|CGI-Type| \
- |-----|----------|----------|---------|---|---|----|---------|---------|------|-------------|--------|------------------|-------------------------------------------|---------------------------------------------|---------------------------------|------------------------------|-----------------|---------------|----------|--------| \
- |0    |input01\_1|1         |114716123|C  |T  |chr1|114716123|snp      |+     |input01      |NRAS    |G13D              |oncogenic \(predicted and annotated\)|driver \(boostDM: non-tissue-specific model\)|cgi,oncokb,clinvar:13901         |chr1:114716123 C\>T |missense\_variant|ENST00000369535|+         |SNV     |  |1    |input01\_2|9         |5073770|G    |T  |chr9|5073770  |snp      |+     |input01      |JAK2    |V617F             |oncogenic \(annotated\)              |passenger \(oncodriveMUT\)                        |cgi,oncokb,clinvar:14662         |chr9:5073770 G\>T   |missense\_variant|ENST00000381652|+         |SNV     |}
-___
+{| index | Input ID   | CHROMOSOME | POSITION  | REF | ALT | CHR  | POS       | ALT\_TYPE | STRAND | CGI-Sample ID | CGI-Gene | CGI-Protein Change | CGI-Oncogenic Summary                 | CGI-Oncogenic Prediction                      | CGI-External oncogenic annotation | CGI-Mutation        | CGI-Consequence   | CGI-Transcript  | CGI-STRAND | CGI-Type |
+|-------|------------|------------|-----------|-----|-----|------|-----------|-----------|--------|---------------|----------|--------------------|---------------------------------------|-----------------------------------------------|-----------------------------------|---------------------|-------------------|-----------------|------------|----------|
+| 0     | input01\_1 | 1          | 114716123 | C   | T   | chr1 | 114716123 | snp       | +      | input01       | NRAS     | G13D               | oncogenic \(predicted and annotated\) | driver \(boostDM: non-tissue-specific model\) | cgi,oncokb,clinvar:13901          | chr1:114716123 C\>T | missense\_variant | ENST00000369535 | +          | SNV      |
+| 1     | input01\_2 | 9          | 5073770   | G   | T   | chr9 | 5073770   | snp       | +      | input01       | JAK2     | V617F              | oncogenic \(annotat)}
