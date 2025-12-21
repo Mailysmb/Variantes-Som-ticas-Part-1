@@ -20,3 +20,23 @@ Receiving objects: 100% (226/226), 8.63 MiB | 12.89 MiB/s, done.
 Resolving deltas: 100% (106/106), done.
 ```
 ___
+#### 2. Agora vamos até o Git LMABRASIL -HG38 usando o API REST no Google Colab 
+> Vai cortar pelas colunas de 1 a 4 e criar um novo arquivo chamado df_WP048-cgi.txt e listar as 10 primeiras linhas \
+> Coluna 1: CHROM (converte para CHR) - formato que o CGI gosta \
+> Coluna 2: POS \
+> Coluna 3: REF \
+> Coluna 4: ALT
+```
+%%bash
+cut -f1-4 /content/lmabrasil-hg38/vep_output/liftOver_WP048_hg19ToHg38.vep.filter.tsv | sed -e "s/CHROM/CHR/g"  > df_WP048-cgi.txt
+
+#Listar as 10 primeiras linhas (se tiver 10)
+head df_WP048-cgi.txt
+```
+#### Ouput gerado
+```
+CHR	POS	REF	ALT
+chr1	114716123	C	T
+chr9	5073770	G	T
+```
+___
