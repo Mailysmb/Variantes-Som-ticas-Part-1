@@ -152,4 +152,9 @@ Archive:  /content/results/WP048/WP048-cgi.zip
   inflating: /content/results/WP048/summary.txt  
 ```
 ___
-#### 10. 
+#### 10. Visualizar a tabela alterations.tsv
+```
+!pip install pandas
+```
+#### Output gerado
+```
