@@ -172,13 +172,12 @@ import pandas as pd
 pd.read_csv('/content/results/WP048/alterations.tsv',sep='\t',index_col=False, engine= 'python')
 ```
 #### Output gerado
-{
 |index | Input ID   | CHROMOSOME | POSITION  | REF | ALT | CHR  | POS       | ALT\_TYPE | STRAND | CGI-Sample ID | CGI-Gene | CGI-Protein Change | CGI-Oncogenic Summary                 | CGI-Oncogenic Prediction                      | CGI-External oncogenic annotation | CGI-Mutation        | CGI-Consequence   | CGI-Transcript  | CGI-STRAND | CGI-Type |
 |------|------------|------------|-----------|-----|-----|------|-----------|-----------|--------|---------------|----------|--------------------|---------------------------------------|-----------------------------------------------|-----------------------------------|---------------------|-------------------|-----------------|------------|----------|
 | 0    | input01\_1 | 1          | 114716123 | C   | T   | chr1 | 114716123 | snp       | +      | input01       | NRAS     | G13D               | oncogenic \(predicted and annotated\) | driver \(boostDM: non-tissue-specific model\) | cgi,oncokb,clinvar:13901          | chr1:114716123 C\>T | missense\_variant | ENST00000369535 | +          | SNV      |
-| 1    | input01\_2 | 9          | 5073770   | G   | T   | chr9 | 5073770   | snp       | +      | input01       | JAK2     | V617F              | oncogenic \(annotat) : }
+| 1    | input01\_2 | 9          | 5073770   | G   | T   | chr9 | 5073770   | snp       | +      | input01       | JAK2     | V617F              | oncogenic \(annotat)
 ___
 #### 12. Repita todos os passos paara as amostras WP017, WP019, WP058 e WP068
 > O seu e-mail e Token são sempre os mesmos para cada amostra, mas muda o JOB ID
 ___
-## Tabel Geral com as variante somáticas presentes e toas as amostras 
+#### 13. Tabel Geral com as variante somáticas presentes e toas as amostras 
