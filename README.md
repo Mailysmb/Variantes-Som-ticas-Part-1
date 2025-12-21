@@ -5,7 +5,7 @@ ___
 #### 2. Analisar as amostras WP048, WP017, WP019, WP058 e WP068.
 #### 3. Montar uma tabela geral que reúne informações das 5 amostras analisadas.
 ___
-#### 1. Primeiro vamos clonar o Git IMABRASIL-HG38
+#### 1. Clonar o github IMABRASIL-HG38
 ```
 !git clone https://github.com/renatopuga/lmabrasil-hg38.git 
 ```
@@ -20,7 +20,7 @@ Receiving objects: 100% (226/226), 8.63 MiB | 12.89 MiB/s, done.
 Resolving deltas: 100% (106/106), done.
 ```
 ___
-#### 2. Agora vamos até o Git LMABRASIL -HG38 usando o API REST no Google Colab 
+#### 2. Vá até o github lmabrasil-hg38 na sessão Usando CGI via API Rest no Google Colab.
 > Vai cortar pelas colunas de 1 a 4 e criar um novo arquivo chamado df_WP048-cgi.txt e listar as 10 primeiras linhas \
 > Coluna 1: CHROM (converte para CHR) - formato que o CGI gosta \
 > Coluna 2: POS \
@@ -41,10 +41,10 @@ chr9	5073770	G	T
 ```
 ___
 #### 3. Crie uma conta no CGI para gerar o seu TOKEN
-> https://www.cancergenomeinterpreter.org/rest_api
+> (https://www.cancergenomeinterpreter.org/rest_api)
 ___
 #### 4. Enviar JOB para o CGI API
-> Não esqueça de alteral o seu e-mail e seu TOKEN
+> Não esqueça de alterar o seu e-mail e seu TOKEN
 ```
 import requests
 headers = {'Authorization': 'mailysmb@gmail.com {SEU_TOKEN}'}
@@ -60,5 +60,28 @@ r.json()
 #### Output gerado
 ```
  '9e078c95efb397138091'
+```
+___
+#### Verificando o status do JobID
+> Status possíveis são: Running, Error ou Done.\
+> Utilise o código de letras e número gerado anteriomente no JOB
+```
+import requests
+job_id ="9e078c95efb397138091"
+
+headers = {'Authorization': 'mailysmb@gmail.com {SEU_TOKEN}'}
+r = requests.get('https://www.cancergenomeinterpreter.org/api/v1/%s' % job_id, headers=headers)
+r.json()
+```
+#### Output gerado
+```
+{'status': 'Done',
+ 'metadata': {'id': '76f95072cb1a8ce6c53e',
+  'user': 'mailysmb@gmail.com',
+  'title': 'Somatic MF WP048',
+  'cancertype': 'HEMATO',
+  'reference': 'hg38',
+  'dataset': 'input.tsv',
+  'date': '2025-12-13 13:48:43'}}
 ```
 ___
