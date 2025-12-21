@@ -1,7 +1,7 @@
 # Variantes Somáticas 1
 ___
 ### Objetivo: 
-#### 1. Fazer a filtragem de variantes de câncer somáticas do VCF até o CGI, para difenciar variantes drivers ou passengers de câncer do seu VCF   
+#### 1. Fazer a filtragem de variantes de câncer somáticas do VCF até o CGI (Cancer Genome Interpreter), para difenciar variantes drivers ou passengers de câncer do seu VCF   
 #### 2. Analisar as amostras WP048, WP017, WP019, WP058 e WP068.
 #### 3. Montar uma tabela geral que reúne informações das 5 amostras analisadas.
 ___
@@ -38,5 +38,27 @@ head df_WP048-cgi.txt
 CHR	POS	REF	ALT
 chr1	114716123	C	T
 chr9	5073770	G	T
+```
+___
+#### 3. Crie uma conta no CGI para gerar o seu TOKEN
+> https://www.cancergenomeinterpreter.org/rest_api
+___
+#### 4. Enviar JOB para o CGI API
+> Não esqueça de alteral o seu e-mail e seu TOKEN
+```
+import requests
+headers = {'Authorization': 'mailysmb@gmail.com {SEU_TOKEN}'}
+payload = {'cancer_type': 'HEMATO', 'title': 'Somatic MF WP048', 'reference': 'hg38'}
+r = requests.post('https://www.cancergenomeinterpreter.org/api/v1',
+                headers=headers,
+                files={
+                        'mutations': open('/content/df_WP048-cgi.txt', 'rb')
+                        },
+                data=payload)
+r.json()
+```
+#### Output gerado
+```
+ '9e078c95efb397138091'
 ```
 ___
