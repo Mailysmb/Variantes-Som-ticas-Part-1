@@ -119,4 +119,11 @@ ___
 alterations.tsv: Arquivo gerado de análise de alterações que contém as anotações de todas as variantes
 biomarkers.tsv: Arquivo gerado que contém os biomarcadores putativos de resposta ao medicamento encontrados no tumor, organizados de acordo com diferentes níveis de relevância clínica
 input01.tsv: Arquivo de entrada padronizado do (CGI)para conferência de integridade, permitindo identificar variantes ignoradas ou inconsistências de interpretação."
-summary.txt: ...
+summary.txt: Arquivo de texto com o sumário estatístico detalhado para cada amostra processada na análise.
+___
+#### 7. Criar o diretorio com o ID da amostra dentro de results
+```
+%%bash
+mkdir -p results/WP048
+```
+___
